@@ -1,8 +1,10 @@
+import FlowBuilder from "./components/FlowBuilder";
+
 function App() {
 
   return (
     <>
-      <h1>Chatbot Flow Builder</h1>
+      <FlowBuilder />
     </>
   )
 }
